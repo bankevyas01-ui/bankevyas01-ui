@@ -47,7 +47,7 @@ export default function About() {
 
             {/* Paragraphs */}
             <motion.p variants={fadeUp} className="font-body text-[#A3A3A3] text-base leading-relaxed mb-4">
-              I&apos;m Banke Vyas, a second-year B.Tech Computer Science student who believes the
+              I&apos;m Sachin vyas, a second-year B.Tech Computer Science student who believes the
               fastest way to learn is by building things that might blow up in your face. My terminal
               history is full of segfaults, broken pipelines, and hard-won lessons.
             </motion.p>
